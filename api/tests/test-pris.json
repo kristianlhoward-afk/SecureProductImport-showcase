@@ -1,0 +1,6 @@
+{
+  "model": "TEST-API-004",
+  "price_incl_vat": 249,
+  "name":        { "sv": "Testtoner moms", "en": "Test toner VAT" },
+  "description": { "sv": "<p>Test av moms.</p>", "en": "<p>VAT test.</p>" }
+}

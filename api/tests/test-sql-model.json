@@ -1,0 +1,6 @@
+{
+  "model": "X' OR '1'='1",
+  "price_incl_vat": 99,
+  "name":        { "sv": "SQL-test", "en": "SQL test" },
+  "description": { "sv": "<p>Test</p>", "en": "<p>Test</p>" }
+}

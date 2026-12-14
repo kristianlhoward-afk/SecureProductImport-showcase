@@ -1,0 +1,6 @@
+{
+  "model": "TEST API!",
+  "price_incl_vat": "gratis",
+  "name":        { "sv": "", "en": "x" },
+  "description": { "sv": "<p>a</p>", "en": "<p>a</p>" }
+}

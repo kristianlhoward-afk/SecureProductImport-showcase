@@ -1,0 +1,6 @@
+{
+  "model": "TEST-API-005",
+  "price_incl_vat": 199,
+  "name":        { "sv": "Test <script>alert(1)</script>", "en": "Test <b>bold</b> & \"quote\"" },
+  "description": { "sv": "<p>Beskrivning (test).</p>", "en": "<p>Description (test).</p>" }
+}

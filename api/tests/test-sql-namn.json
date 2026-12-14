@@ -1,0 +1,6 @@
+{
+  "model": "TEST-API-006",
+  "price_incl_vat": 99,
+  "name":        { "sv": "Test'; DROP TABLE oc_product; --", "en": "Test' OR '1'='1" },
+  "description": { "sv": "<p>Test</p>", "en": "<p>Test</p>" }
+}

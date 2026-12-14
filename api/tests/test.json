@@ -1,0 +1,8 @@
+{
+  "model": "TEST-API-002",
+  "price": 249.00,
+  "quantity": 0,
+  "name":        { "sv": "Testtoner Brother TN-2420 svart", "en": "Test toner Brother TN-2420 black" },
+  "description": { "sv": "<p>Kompatibel tonerkassett (test).</p>", "en": "<p>Compatible toner cartridge (test).</p>" },
+  "meta_description": { "sv": "Testprodukt från import-API:et", "en": "Test product from the import API" }
+}
